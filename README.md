@@ -18,6 +18,6 @@ Claude Code, n8n, Supabase, React, Next.js, Vercel, Notion, Airtable, Mermaid
 
 ## En ce moment
 
-Je cherche une alternance de chef de projet digital, data et IA à partir de janvier 2027, en parallèle du Mastère Transformation digitale, Data et IA de l'ISCOD. Je suis basé à Saint-Gratien (95).
+Je cherche un poste de chef de projet IA ou de consultant IA à partir de janvier 2027, en Île-de-France ou en télétravail.
 
 Pour me contacter : [LinkedIn](https://www.linkedin.com/in/oumaraidarakeinde)
